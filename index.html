@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EuroCycle Route Planner</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            🚴 EuroCycle
+        </div>
+
+        <button class="hamburger" id="hamburger">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="favorites.html">Favorites</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h1>Plan Your Next European Cycling Adventure</h1>
+        <p>Find routes, rentals, and repair stations across Europe.</p>
+    </section>
+
+    <section class="search-section">
+
+        <h2>Search Location</h2>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="locationInput"
+                placeholder="Enter city or country">
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="content-grid">
+
+        <div class="map-panel">
+
+            <h2>Route Map</h2>
+
+            <img
+                src="assets/placeholder-map.jpg"
+                alt="Map Placeholder">
+
+        </div>
+
+        <div class="route-panel">
+
+            <h2>Route Information</h2>
+
+            <div class="route-card">
+                <p><strong>Distance:</strong> 35 km</p>
+                <p><strong>Duration:</strong> 2h 10m</p>
+                <p><strong>Elevation:</strong> 240 m</p>
+                <p><strong>Difficulty:</strong> Medium</p>
+
+                <button id="saveRoute">
+                    Save Route
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="js/menu.js"></script>
+<script src="js/search.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

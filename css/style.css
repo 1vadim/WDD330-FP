@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1rem 2rem;
+
+    background: #2E7D32;
+    color: white;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.hamburger {
+    display: none;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 3rem;
+}
+
+/* SEARCH */
+
+.search-section {
+    padding: 2rem;
+}
+
+.search-box {
+    display: flex;
+    gap: 1rem;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 0.8rem;
+}
+
+.search-box button {
+    padding: 0.8rem 1.5rem;
+}
+
+/* CONTENT */
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+
+    gap: 2rem;
+
+    padding: 2rem;
+}
+
+.map-panel,
+.route-panel {
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 1rem;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.map-panel img {
+    width: 100%;
+}
+
+.route-card p {
+    margin-bottom: 10px;
+}
+
+.route-card button {
+    margin-top: 1rem;
+    width: 100%;
+    padding: 1rem;
+
+    background: #1565C0;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+}
+
+/* FAVORITES */
+
+.favorites-page {
+    padding: 2rem;
+}
+
+.favorite-item {
+    background: white;
+
+    margin-bottom: 1rem;
+
+    padding: 1rem;
+
+    border-radius: 10px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .hamburger {
+        display: block;
+
+        background: none;
+        border: none;
+
+        color: white;
+        font-size: 1.5rem;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+
+        top: 70px;
+        left: 0;
+
+        width: 100%;
+
+        background: #2E7D32;
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 1rem;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
